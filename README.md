@@ -16,7 +16,7 @@ A second version of the talk is built around one layout meeting: **[open it](htt
 
 Slides 1 to 9 are the talk. Slides 10 to 12 answer common questions. "Open SveaFlow" on slide 4 opens the app when it runs on the same computer, at `http://localhost:5173/`.
 
-In the meeting version, slides 1 to 8 are the talk and slides 9 to 14 answer common questions. Its "Open SveaFlow" button, also on slide 4, opens the demo meeting at `http://localhost:5173/?stage&meeting=cast`.
+The meeting version has seven slides. Its "Open SveaFlow" button, also on slide 4, opens the demo meeting at `http://localhost:5173/?stage&meeting=cast`.
 
 ## How it works
 
